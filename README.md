@@ -44,10 +44,3 @@ archived numbers at the third decimal: the YOLOv8n Large cell is printed as
 0.901 (the unrounded value is 941/1045 = 0.900478, i.e. 0.900), and the
 GLM-4.6V-Flash SFT Medium cell is printed as 0.578 (the archived value is
 436/755 = 0.57748, i.e. 0.577).
-
-## Data definition
-
-Recall is computed on the 4,306-image test split (5,189 ground-truth boxes)
-with same-class, per-image, one-to-one matching at IoU >= 0.5; boxes are
-binned by ground-truth box area as a fraction of the image area: tiny < 0.01,
-small 0.01-0.05, medium 0.05-0.20, large >= 0.20.
