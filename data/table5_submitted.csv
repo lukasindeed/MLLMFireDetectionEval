@@ -1,0 +1,6 @@
+model,tiny,small,medium,large,checkpoint,source
+YOLOv8n,0.583,0.724,0.743,0.901,yolov8n (same run as Table 3),data/current_metrics/yolov8n.json
+Qwen3.5-9B SFT,0.476,0.627,0.664,0.878,1-epoch SFT (checkpoint-442),data/old_checkpoint_results.json (qwen35_9b_sft)
+Qwen3.5-9B GRPO,0.432,0.617,0.653,0.895,earlier GRPO (checkpoint-250),data/old_checkpoint_results.json (qwen35_9b_grpo)
+GLM-4.6V-Flash SFT,0.376,0.566,0.578,0.855,1-epoch SFT (checkpoint-442),data/old_checkpoint_results.json (glm_sft)
+GLM-4.6V-Flash GRPO,0.312,0.578,0.605,0.888,GRPO (checkpoint-250),data/old_checkpoint_results.json (glm_grpo)

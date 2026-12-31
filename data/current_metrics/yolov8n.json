@@ -1,0 +1,207 @@
+{
+  "protocol": {
+    "confidence_threshold": 0.3258022367954254,
+    "confidence_ties": "complete groups",
+    "data_root": "data_freeze/eval_v1 (not included; see README)",
+    "iou_threshold": 0.5,
+    "matching": "same-class maximum-cardinality one-to-one",
+    "missing_policy": "empty prediction",
+    "split": "test"
+  },
+  "runs": {
+    "yolov8n": {
+      "confidence_summary": {
+        "boxes": 74088,
+        "exactly_one": 0,
+        "exactly_one_rate": 0.0,
+        "maximum": 0.9728131890296936,
+        "mean": 0.06024865034800649,
+        "minimum": 0.0010000593028962612,
+        "unique_values": 73783
+      },
+      "coverage": {
+        "conflicting_duplicates": 0,
+        "duplicates": 0,
+        "expected": 4306,
+        "extra": 0,
+        "extra_image_names": [],
+        "files": [
+          "paper_eval/runs/yolov8n/raw/predictions_test.jsonl"
+        ],
+        "missing": 0,
+        "missing_image_names": [],
+        "rows": 4306,
+        "strict_schema_rate": 1.0,
+        "strict_schema_valid": 4306,
+        "tolerant_parse_rate": 1.0,
+        "tolerant_parse_valid": 4306,
+        "unique_expected": 4306,
+        "unnamed": 0
+      },
+      "diagnostics": {
+        "class_by_size": {
+          "fire": {
+            "large": {
+              "matched": 48,
+              "n": 61,
+              "recall": 0.7868852459016393
+            },
+            "medium": {
+              "matched": 218,
+              "n": 278,
+              "recall": 0.7841726618705036
+            },
+            "small": {
+              "matched": 498,
+              "n": 679,
+              "recall": 0.7334315169366715
+            },
+            "tiny": {
+              "matched": 1063,
+              "n": 1860,
+              "recall": 0.571505376344086
+            }
+          },
+          "smoke": {
+            "large": {
+              "matched": 893,
+              "n": 984,
+              "recall": 0.907520325203252
+            },
+            "medium": {
+              "matched": 343,
+              "n": 477,
+              "recall": 0.7190775681341719
+            },
+            "small": {
+              "matched": 251,
+              "n": 355,
+              "recall": 0.7070422535211267
+            },
+            "tiny": {
+              "matched": 310,
+              "n": 495,
+              "recall": 0.6262626262626263
+            }
+          }
+        },
+        "classification": {
+          "Fire": {
+            "f1": 0.7438752783964365,
+            "precision": 0.7292576419213974,
+            "recall": 0.759090909090909,
+            "support": 220
+          },
+          "Fire & Smoke": {
+            "f1": 0.9036004645760743,
+            "precision": 0.9407496977025392,
+            "recall": 0.8692737430167597,
+            "support": 895
+          },
+          "None": {
+            "f1": 0.9535333978702807,
+            "precision": 0.926187118006582,
+            "recall": 0.9825436408977556,
+            "support": 2005
+          },
+          "Smoke": {
+            "f1": 0.8930272845387613,
+            "precision": 0.9180765805877115,
+            "recall": 0.8693086003372681,
+            "support": 1186
+          },
+          "confusion_matrix": [
+            [
+              778,
+              53,
+              59,
+              5
+            ],
+            [
+              29,
+              167,
+              8,
+              16
+            ],
+            [
+              19,
+              0,
+              1031,
+              136
+            ],
+            [
+              1,
+              9,
+              25,
+              1970
+            ]
+          ],
+          "weighted_f1": 0.9157779375837637
+        },
+        "matched_iou_ge_075_rate": 0.6570088300220751,
+        "matched_iou_mean": 0.7878580217282897,
+        "none_fp_images": 35,
+        "overgen_positive_images": 771,
+        "positive_empty_images": 157,
+        "size": {
+          "large": {
+            "matched": 941,
+            "n": 1045,
+            "recall": 0.9004784688995215
+          },
+          "medium": {
+            "matched": 561,
+            "n": 755,
+            "recall": 0.743046357615894
+          },
+          "small": {
+            "matched": 749,
+            "n": 1034,
+            "recall": 0.7243713733075435
+          },
+          "tiny": {
+            "matched": 1373,
+            "n": 2355,
+            "recall": 0.5830148619957537
+          }
+        }
+      },
+      "mAP50": 0.7587377734261129,
+      "overall": {
+        "operating_point": {
+          "f1": 0.7247275272472753,
+          "fn": 1565,
+          "fp": 1188,
+          "precision": 0.7531172069825436,
+          "recall": 0.6984004625168626,
+          "threshold": 0.3258022367954254,
+          "tp": 3624
+        }
+      },
+      "per_class": {
+        "fire": {
+          "operating_point": {
+            "f1": 0.670581758120756,
+            "fn": 1051,
+            "fp": 744,
+            "precision": 0.7106184364060677,
+            "recall": 0.6348158443363446,
+            "threshold": 0.3258022367954254,
+            "tp": 1827
+          }
+        },
+        "smoke": {
+          "operating_point": {
+            "f1": 0.7895430579964852,
+            "fn": 514,
+            "fp": 444,
+            "precision": 0.8018741633199464,
+            "recall": 0.7775854608394634,
+            "threshold": 0.3258022367954254,
+            "tp": 1797
+          }
+        }
+      }
+    }
+  }
+}

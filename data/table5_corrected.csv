@@ -1,0 +1,6 @@
+model,tiny,small,medium,large,checkpoint,source
+YOLOv8n,0.583,0.724,0.743,0.900,yolov8n,data/current_metrics/yolov8n.json
+Qwen3.5-9B SFT,0.514,0.666,0.718,0.896,4-epoch SFT (q35-9b_ep4_cap1600),data/current_metrics/qwen35_9b_sft_ep4.json (q35-9b_ep4_cap1600)
+Qwen3.5-9B GRPO,0.526,0.663,0.719,0.898,4-epoch SFT + GRPO (q35-9b-grpo-sft4ep),data/current_metrics/qwen35_9b_grpo_sft4ep.json (q35-9b-grpo-sft4ep)
+GLM-4.6V-Flash SFT,0.412,0.618,0.665,0.876,4-epoch SFT (glm_ep4_cap1600),data/current_metrics/glm46v_flash_sft_ep4.json (glm_ep4_cap1600)
+GLM-4.6V-Flash GRPO,0.409,0.613,0.650,0.881,4-epoch SFT + GRPO (glm_grpo_sft4ep),data/current_metrics/glm46v_flash_grpo_sft4ep.json (glm_grpo_sft4ep)
